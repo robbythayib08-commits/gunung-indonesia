@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda - Gunung Indonesia</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="home-page">
+    <nav>
+      <a href="index.html" class="fix">Gunung Indonesia</a>
+      <ul>
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="gunung.html">Gunung</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="maps.html">Sitemap</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <span class="hero-badge">Jelajahi Nusantara</span>
+      <h1>GUNUNG DI INDONESIA</h1>
+      <p>
+        Temukan informasi lengkap gunung-gunung terbaik di Indonesia, mulai
+        dari sejarah, ketinggian, jalur pendakian, hingga titik lokasi Google
+        Maps basecamp.
+      </p>
+      <div class="hero-actions">
+        <a href="gunung.html" class="btn-utama">Mulai Mendaki</a>
+        <a href="maps.html" class="btn-sekunder">Lihat Sitemap</a>
+      </div>
+    </section>
+
+    <section class="stats-bar">
+      <div class="stat-box">
+        <strong>12+</strong>
+        <span>Gunung Populer Indonesia</span>
+      </div>
+      <div class="stat-box">
+        <strong>40+</strong>
+        <span>Jalur &amp; Titik Google Maps</span>
+      </div>
+      <div class="stat-box">
+        <strong>100%</strong>
+        <span>Panduan &amp; Ulasan Pendaki</span>
+      </div>
+    </section>
+
+    <main class="konten">
+      <section class="media-grid">
+        <div class="media-card">
+          <h2>Video Panorama Pegunungan</h2>
+          <p>
+            Nikmati cuplikan keindahan alam pegunungan Indonesia sebelum memulai
+            perjalanan pendakianmu.
+          </p>
+          <video
+            class="video-player"
+            controls
+            playsinline
+            poster="../image/bg.jpeg"
+          >
+            <source src="../image/tentang.mp4" type="video/mp4" />
+            Browser Anda tidak mendukung pemutar video HTML5.
+          </video>
+        </div>
+
+        <div class="media-card">
+          <h2>Audio Suasana Alam Gunung</h2>
+          <p>
+            Putar suara angin dan harmoni alam pegunungan untuk menemani kamu
+            membaca informasi jalur pendakian.
+          </p>
+          <div class="audio-box">
+            <strong>Suara Alam Pegunungan (Loop)</strong>
+            <p style="margin: 4px 0 0; font-size: 13px">
+              Klik tombol putar di bawah untuk mendengarkan audio ambient.
+            </p>
+            <audio controls loop>
+              <source src="../audio/suara-alam.wav" type="audio/wav" />
+              Browser Anda tidak mendukung pemutar audio HTML5.
+            </audio>
+          </div>
+
+          <div style="margin-top: 18px">
+            <h3 style="color: #1b5e20; font-size: 17px; margin-bottom: 6px">
+              Rekomendasi Gunung Populer
+            </h3>
+            <p style="margin-bottom: 10px">
+              Bingung memilih tujuan? Cek beberapa gunung favorit pendaki:
+            </p>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap">
+              <a href="../detail/lawu.html" class="btn-maps-mini">Gunung Lawu</a>
+              <a href="../detail/bromo.html" class="btn-maps-mini">Gunung Bromo</a>
+              <a href="../detail/rinjani.html" class="btn-maps-mini">Gunung Rinjani</a>
+              <a href="../detail/semeru.html" class="btn-maps-mini">Gunung Semeru</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bagian" id="ulasan-section">
+        <h2>Ulasan Pendaki</h2>
+        <p style="margin-bottom: 18px">
+          Bagikan pengalaman mendakimu atau baca kesan dari pendaki lain.
+        </p>
+
+        <div class="ulasan-grid">
+          <form class="form-ulasan" id="form-ulasan">
+            <div>
+              <label for="ulasan-nama">Nama Pendaki</label>
+              <input
+                type="text"
+                id="ulasan-nama"
+                placeholder="Contoh: Andi Wijaya"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="ulasan-gunung">Gunung yang Didaki</label>
+              <select id="ulasan-gunung">
+                <option value="Gunung Lawu">Gunung Lawu</option>
+                <option value="Gunung Bromo">Gunung Bromo</option>
+                <option value="Gunung Ciremai">Gunung Ciremai</option>
+                <option value="Gunung Gede">Gunung Gede</option>
+                <option value="Gunung Merbabu">Gunung Merbabu</option>
+                <option value="Gunung Papandayan">Gunung Papandayan</option>
+                <option value="Gunung Prau">Gunung Prau</option>
+                <option value="Gunung Rinjani">Gunung Rinjani</option>
+                <option value="Gunung Semeru">Gunung Semeru</option>
+                <option value="Gunung Sindoro">Gunung Sindoro</option>
+                <option value="Gunung Slamet">Gunung Slamet</option>
+                <option value="Gunung Sumbing">Gunung Sumbing</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="ulasan-rating">Rating Pengalaman</label>
+              <select id="ulasan-rating">
+                <option value="5">★★★★★ (5 - Luar Biasa)</option>
+                <option value="4">★★★★☆ (4 - Sangat Bagus)</option>
+                <option value="3">★★★☆☆ (3 - Cukup Bagus)</option>
+                <option value="2">★★☆☆☆ (2 - Menantang)</option>
+                <option value="1">★☆☆☆☆ (1 - Kurang)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="ulasan-komentar">Ulasan &amp; Tips</label>
+              <textarea
+                id="ulasan-komentar"
+                rows="3"
+                placeholder="Ceritakan jalur favorit, kondisi cuaca, atau tips untuk pendaki lain..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-utama">Kirim Ulasan</button>
+            <div class="ulasan-notif" id="ulasan-notif"></div>
+          </form>
+
+          <div class="daftar-ulasan" id="daftar-ulasan"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Gunung Indonesia &middot;
+        <a href="maps.html">Peta Situs (Sitemap)</a>
+      </p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

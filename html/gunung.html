@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Gunung - Gunung Indonesia</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <a href="index.html" class="fix">Gunung Indonesia</a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="gunung.html" class="active">Gunung</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="maps.html">Sitemap</a></li>
+      </ul>
+    </nav>
+
+    <section class="daftar">
+      <h1>DAFTAR GUNUNG DI INDONESIA</h1>
+      <p>
+        Temukan berbagai informasi lengkap gunung, jalur pendakian, dan titik
+        Google Maps basecamp sebelum memulai perjalananmu.
+      </p>
+    </section>
+
+    <section class="filter-bar">
+      <input
+        type="text"
+        id="cari-gunung"
+        placeholder="Cari nama gunung atau daerah (contoh: Lawu, Jawa Barat)..."
+      />
+      <select id="filter-provinsi">
+        <option value="semua">Semua Provinsi</option>
+        <option value="Jawa Barat">Jawa Barat</option>
+        <option value="Jawa Tengah">Jawa Tengah</option>
+        <option value="Jawa Timur">Jawa Timur</option>
+        <option value="Nusa Tenggara Barat">Nusa Tenggara Barat</option>
+      </select>
+      <div class="hasil-count" id="hasil-count">
+        Menampilkan 12 dari 12 gunung
+      </div>
+    </section>
+
+    <section class="daftar-gunung">
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/lawu.jpeg" alt="Gunung Lawu" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah / Timur</span>
+            <span class="badge-mdpl">3.265 MDPL</span>
+          </div>
+          <h2>Gunung Lawu</h2>
+          <p class="card-desc">
+            Gunung dengan nilai sejarah Majapahit, warung tertinggi Mbok Yem,
+            dan puncak Hargo Dumilah.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/lawu.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Lawu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Timur">
+        <img src="../image/bromo.jpeg" alt="Gunung Bromo" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Timur</span>
+            <span class="badge-mdpl">2.329 MDPL</span>
+          </div>
+          <h2>Gunung Bromo</h2>
+          <p class="card-desc">
+            Ikon wisata kaldera Tengger dengan lautan pasir luas, kawah aktif,
+            dan panorama sunrise terbaik.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/bromo.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Bromo+Jawa+Timur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Barat">
+        <img src="../image/ciremai.jpeg" alt="Gunung Ciremai" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Barat</span>
+            <span class="badge-mdpl">3.078 MDPL</span>
+          </div>
+          <h2>Gunung Ciremai</h2>
+          <p class="card-desc">
+            Atap tertinggi di Jawa Barat dengan kawah ganda megah dan hutan
+            taman nasional yang masih asri.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/ciremai.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Ciremai+Jawa+Barat"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Barat">
+        <img src="../image/gede.jpeg" alt="Gunung Gede" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Barat</span>
+            <span class="badge-mdpl">2.958 MDPL</span>
+          </div>
+          <h2>Gunung Gede</h2>
+          <p class="card-desc">
+            Terkenal dengan Alun-Alun Suryakencana yang dipenuhi bunga
+            edelweis dan air terjun Cibeureum.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/gede.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Gede+Pangrango"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/merbabu.jpeg" alt="Gunung Merbabu" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah</span>
+            <span class="badge-mdpl">3.142 MDPL</span>
+          </div>
+          <h2>Gunung Merbabu</h2>
+          <p class="card-desc">
+            Memiliki padang sabana luas yang memanjakan mata dengan latar
+            gagah Gunung Merapi di hadapannya.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/merbabu.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Merbabu+Jawa+Tengah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Barat">
+        <img
+          src="../image/papandayan.jpeg"
+          alt="Gunung Papandayan"
+          loading="lazy"
+        />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Barat</span>
+            <span class="badge-mdpl">2.665 MDPL</span>
+          </div>
+          <h2>Gunung Papandayan</h2>
+          <p class="card-desc">
+            Ramah bagi pemula dengan daya tarik Kawah Belerang, Hutan Mati
+            yang eksotis, dan Pondok Saladah.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/papandayan.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Papandayan+Garut"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/prau.jpeg" alt="Gunung Prau" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah</span>
+            <span class="badge-mdpl">2.590 MDPL</span>
+          </div>
+          <h2>Gunung Prau</h2>
+          <p class="card-desc">
+            Surga golden sunrise di Dataran Tinggi Dieng dengan bukit
+            teletubbies dan panorama deretan gunung Jawa.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/prau.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Prau+Dieng"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Nusa Tenggara Barat">
+        <img src="../image/rinjani.jpeg" alt="Gunung Rinjani" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Nusa Tenggara Barat</span>
+            <span class="badge-mdpl">3.726 MDPL</span>
+          </div>
+          <h2>Gunung Rinjani</h2>
+          <p class="card-desc">
+            Gunung berapi tertinggi kedua di Indonesia dengan pesona Danau
+            Segara Anak di Pulau Lombok.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/rinjani.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Rinjani+Lombok"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Timur">
+        <img src="../image/semeru.jpeg" alt="Gunung Semeru" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Timur</span>
+            <span class="badge-mdpl">3.676 MDPL</span>
+          </div>
+          <h2>Gunung Semeru</h2>
+          <p class="card-desc">
+            Puncak Mahameru sebagai titik tertinggi Pulau Jawa dengan danau
+            Ranu Kumbolo dan tanjakan cinta.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/semeru.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Semeru+Jawa+Timur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/sindoro.jpeg" alt="Gunung Sindoro" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah</span>
+            <span class="badge-mdpl">3.153 MDPL</span>
+          </div>
+          <h2>Gunung Sindoro</h2>
+          <p class="card-desc">
+            Gunung kembar bersama Sumbing yang memiliki kawah luas, edelweis
+            alami, dan pemandangan lautan awan.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/sindoro.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Sindoro+Jawa+Tengah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/slamet.jpeg" alt="Gunung Slamet" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah</span>
+            <span class="badge-mdpl">3.428 MDPL</span>
+          </div>
+          <h2>Gunung Slamet</h2>
+          <p class="card-desc">
+            Atap tertinggi Jawa Tengah dengan puncak Surono yang menantang
+            dan bentangan alam lima kabupaten.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/slamet.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Slamet+Jawa+Tengah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-provinsi="Jawa Tengah">
+        <img src="../image/sumbing.jpeg" alt="Gunung Sumbing" loading="lazy" />
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="badge-prov">Jawa Tengah</span>
+            <span class="badge-mdpl">3.371 MDPL</span>
+          </div>
+          <h2>Gunung Sumbing</h2>
+          <p class="card-desc">
+            Gunung tertinggi kedua di Jawa Tengah dengan jalur menanjak khas,
+            Puncak Rajawali, dan Puncak Buntu.
+          </p>
+          <div class="card-actions">
+            <a href="../detail/sumbing.html" class="btn-detail">Detail &amp; Rute</a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Gunung+Sumbing+Jawa+Tengah"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-maps-mini"
+              >Maps</a
+            >
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2026 Gunung Indonesia &middot;
+        <a href="maps.html">Peta Situs (Sitemap)</a>
+      </p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

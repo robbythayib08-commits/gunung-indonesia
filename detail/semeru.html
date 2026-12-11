@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gunung Semeru - Gunung Indonesia</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <a href="../html/index.html" class="fix">Gunung Indonesia</a>
+      <ul>
+        <li><a href="../html/index.html">Beranda</a></li>
+        <li><a href="../html/gunung.html" class="active">Gunung</a></li>
+        <li><a href="../html/blog.html">Blog</a></li>
+        <li><a href="../html/tentang.html">Tentang</a></li>
+        <li><a href="../html/maps.html">Sitemap</a></li>
+      </ul>
+    </nav>
+
+    <div class="gambar-utama">
+      <img src="../image/semeru.jpeg" alt="Pemandangan Gunung Semeru" />
+    </div>
+
+    <section class="judul">
+      <h1>Gunung Semeru</h1>
+      <p>Taman Nasional Bromo Tengger Semeru, Jawa Timur</p>
+    </section>
+
+    <main class="konten">
+      <section class="info-ringkas">
+        <div class="info-item">
+          <span>Ketinggian</span>
+          <strong>3.676 MDPL</strong>
+        </div>
+        <div class="info-item">
+          <span>Lokasi</span>
+          <strong>Lumajang &amp; Malang, Jawa Timur</strong>
+        </div>
+        <div class="info-item">
+          <span>Puncak Tertinggi</span>
+          <strong>Mahameru (Atap Pulau Jawa)</strong>
+        </div>
+        <div class="info-item">
+          <span>Peta Puncak</span>
+          <a
+            class="tombol-maps"
+            style="margin-top: 6px"
+            href="https://www.google.com/maps/search/?api=1&query=Gunung+Semeru+Jawa+Timur"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Buka Google Maps</a
+          >
+        </div>
+      </section>
+
+      <section class="bagian">
+        <h2>Sejarah Gunung Semeru</h2>
+        <p>
+          Dalam kitab kuno Tantu Pagelaran abad ke-15, Gunung Semeru dikisahkan
+          sebagai bagian dari Gunung Meru dari India yang dipindahkan oleh para
+          dewa ke Pulau Jawa agar pulau ini seimbang. Nama puncaknya, Mahameru,
+          berarti "Gunung Agung" dan dianggap suci oleh masyarakat Jawa dan Bali.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Tentang Gunung Semeru</h2>
+        <p>
+          Dengan ketinggian 3.676 mdpl, Gunung Semeru adalah gunung tertinggi di
+          Pulau Jawa. Pendakian menuju Semeru terkenal dengan spot ikoniknya
+          seperti Danau Ranu Pani, Danau Ranu Kumbolo, Tanjakan Cinta, Oro-Oro
+          Ombo, Kalimati, hingga medan pasir terjal menuju puncak Mahameru.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Jalur &amp; Pos Utama Gunung Semeru</h2>
+        <p>
+          Berikut gerbang pendakian resmi Gunung Semeru dan pos ikoniknya di
+          Google Maps:
+        </p>
+
+        <div class="daftar-rute">
+          <article class="kartu-rute">
+            <img class="foto-rute" src="../image/semeru.jpeg" alt="Pos Ranu Pani" loading="lazy" />
+            <div class="info-rute">
+              <h3>Via Ranu Pani</h3>
+              <div class="lokasi">Lumajang, Jawa Timur</div>
+              <p class="deskripsi">
+                Pintu gerbang utama pendakian Gunung Semeru tempat registrasi,
+                briefing taman nasional, dan pemeriksaan perlengkapan.
+              </p>
+              <a
+                class="tombol-maps"
+                href="https://www.google.com/maps/search/?api=1&query=Pos+Ranu+Pani+Gunung+Semeru"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat Lokasi Maps
+              </a>
+            </div>
+          </article>
+
+          <article class="kartu-rute">
+            <img class="foto-rute" src="../image/semeru.jpeg" alt="Ranu Kumbolo" loading="lazy" />
+            <div class="info-rute">
+              <h3>Pos Ranu Kumbolo</h3>
+              <div class="lokasi">Kawasan TNBTS, Jawa Timur</div>
+              <p class="deskripsi">
+                Danau air tawar di ketinggian 2.400 mdpl yang menjadi tempat
+                berkemah favorit dengan panorama matahari terbit di antara dua bukit.
+              </p>
+              <a
+                class="tombol-maps"
+                href="https://www.google.com/maps/search/?api=1&query=Ranu+Kumbolo+Gunung+Semeru"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat Lokasi Maps
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="bagian" id="ulasan-section" data-gunung="Gunung Semeru">
+        <h2>Ulasan Pendaki Gunung Semeru</h2>
+        <div class="ulasan-grid">
+          <form class="form-ulasan" id="form-ulasan">
+            <div>
+              <label for="ulasan-nama">Nama Pendaki</label>
+              <input type="text" id="ulasan-nama" placeholder="Nama kamu" required />
+            </div>
+            <div>
+              <label for="ulasan-gunung">Gunung</label>
+              <select id="ulasan-gunung">
+                <option value="Gunung Semeru">Gunung Semeru</option>
+              </select>
+            </div>
+            <div>
+              <label for="ulasan-rating">Rating</label>
+              <select id="ulasan-rating">
+                <option value="5">★★★★★ (5 - Luar Biasa)</option>
+                <option value="4">★★★★☆ (4 - Sangat Bagus)</option>
+                <option value="3">★★★☆☆ (3 - Cukup Bagus)</option>
+                <option value="2">★★☆☆☆ (2 - Menantang)</option>
+                <option value="1">★☆☆☆☆ (1 - Kurang)</option>
+              </select>
+            </div>
+            <div>
+              <label for="ulasan-komentar">Ulasan</label>
+              <textarea id="ulasan-komentar" rows="3" placeholder="Bagikan pengalaman mendaki di Semeru..." required></textarea>
+            </div>
+            <button type="submit" class="btn-utama">Kirim Ulasan</button>
+            <div class="ulasan-notif" id="ulasan-notif"></div>
+          </form>
+          <div class="daftar-ulasan" id="daftar-ulasan"></div>
+        </div>
+      </section>
+
+      <div class="back-wrap">
+        <a href="../html/gunung.html" class="back">&larr; Kembali ke Daftar Gunung</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Gunung Indonesia &middot;
+        <a href="../html/maps.html">Peta Situs (Sitemap)</a>
+      </p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>

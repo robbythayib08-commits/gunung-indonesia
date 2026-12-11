@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gunung Papandayan - Gunung Indonesia</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <a href="../html/index.html" class="fix">Gunung Indonesia</a>
+      <ul>
+        <li><a href="../html/index.html">Beranda</a></li>
+        <li><a href="../html/gunung.html" class="active">Gunung</a></li>
+        <li><a href="../html/blog.html">Blog</a></li>
+        <li><a href="../html/tentang.html">Tentang</a></li>
+        <li><a href="../html/maps.html">Sitemap</a></li>
+      </ul>
+    </nav>
+
+    <div class="gambar-utama">
+      <img src="../image/papandayan.jpeg" alt="Pemandangan Gunung Papandayan" />
+    </div>
+
+    <section class="judul">
+      <h1>Gunung Papandayan</h1>
+      <p>Taman Wisata Alam Gunung Papandayan, Garut, Jawa Barat</p>
+    </section>
+
+    <main class="konten">
+      <section class="info-ringkas">
+        <div class="info-item">
+          <span>Ketinggian</span>
+          <strong>2.665 MDPL</strong>
+        </div>
+        <div class="info-item">
+          <span>Lokasi</span>
+          <strong>Cisurupan, Garut, Jawa Barat</strong>
+        </div>
+        <div class="info-item">
+          <span>Daya Tarik</span>
+          <strong>Hutan Mati &amp; Tegal Alun</strong>
+        </div>
+        <div class="info-item">
+          <span>Peta Lokasi</span>
+          <a
+            class="tombol-maps"
+            style="margin-top: 6px"
+            href="https://www.google.com/maps/search/?api=1&query=Gunung+Papandayan+Garut"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Buka Google Maps</a
+          >
+        </div>
+      </section>
+
+      <section class="bagian">
+        <h2>Sejarah Gunung Papandayan</h2>
+        <p>
+          Gunung Papandayan tercatat pernah mengalami letusan besar pada tahun
+          1772 yang membentuk kawasan kawah luas dan lembah baru di lerengnya.
+          Letusan pada tahun 2002 juga turut membentuk lanskap unik berupa
+          Hutan Mati (Dead Forest) yang kini menjadi salah satu ikon fotografi
+          terkenal di kalangan pendaki.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Tentang Gunung Papandayan</h2>
+        <p>
+          Terletak di Kabupaten Garut pada ketinggian 2.665 mdpl, Gunung
+          Papandayan sangat ramah bagi pendaki pemula karena jalurnya yang
+          landai dan tertata. Pengunjung dapat menikmati Kawah Mas yang
+          mengepulkan asap belerang, area kemah Pondok Saladah, Hutan Mati,
+          serta padang edelweis di Tegal Alun.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Jalur &amp; Spot Utama Gunung Papandayan</h2>
+        <p>
+          Berikut akses jalur pendakian dan titik penting Gunung Papandayan di
+          Google Maps:
+        </p>
+
+        <div class="daftar-rute">
+          <article class="kartu-rute">
+            <img class="foto-rute" src="../image/papandayan.jpeg" alt="Gerbang Camp David" loading="lazy" />
+            <div class="info-rute">
+              <h3>Via Camp David (Cisurupan)</h3>
+              <div class="lokasi">Garut, Jawa Barat</div>
+              <p class="deskripsi">
+                Pintu masuk utama Taman Wisata Alam Papandayan dengan area
+                parkir luas, fasilitas lengkap, dan akses langsung ke Kawah Mas.
+              </p>
+              <a
+                class="tombol-maps"
+                href="https://www.google.com/maps/search/?api=1&query=TWA+Gunung+Papandayan+Camp+David"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat Lokasi Maps
+              </a>
+            </div>
+          </article>
+
+          <article class="kartu-rute">
+            <img class="foto-rute" src="../image/papandayan.jpeg" alt="Via Pangalengan" loading="lazy" />
+            <div class="info-rute">
+              <h3>Via Pangalengan (Malabar)</h3>
+              <div class="lokasi">Bandung, Jawa Barat</div>
+              <p class="deskripsi">
+                Jalur alternatif dari kawasan perkebunan teh Pangalengan yang
+                menembus langsung ke padang edelweis Tegal Alun.
+              </p>
+              <a
+                class="tombol-maps"
+                href="https://www.google.com/maps/search/?api=1&query=Tegal+Alun+Gunung+Papandayan"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lihat Lokasi Maps
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="bagian" id="ulasan-section" data-gunung="Gunung Papandayan">
+        <h2>Ulasan Pendaki Gunung Papandayan</h2>
+        <div class="ulasan-grid">
+          <form class="form-ulasan" id="form-ulasan">
+            <div>
+              <label for="ulasan-nama">Nama Pendaki</label>
+              <input type="text" id="ulasan-nama" placeholder="Nama kamu" required />
+            </div>
+            <div>
+              <label for="ulasan-gunung">Gunung</label>
+              <select id="ulasan-gunung">
+                <option value="Gunung Papandayan">Gunung Papandayan</option>
+              </select>
+            </div>
+            <div>
+              <label for="ulasan-rating">Rating</label>
+              <select id="ulasan-rating">
+                <option value="5">★★★★★ (5 - Luar Biasa)</option>
+                <option value="4">★★★★☆ (4 - Sangat Bagus)</option>
+                <option value="3">★★★☆☆ (3 - Cukup Bagus)</option>
+                <option value="2">★★☆☆☆ (2 - Menantang)</option>
+                <option value="1">★☆☆☆☆ (1 - Kurang)</option>
+              </select>
+            </div>
+            <div>
+              <label for="ulasan-komentar">Ulasan</label>
+              <textarea id="ulasan-komentar" rows="3" placeholder="Bagikan pengalaman mendaki di Papandayan..." required></textarea>
+            </div>
+            <button type="submit" class="btn-utama">Kirim Ulasan</button>
+            <div class="ulasan-notif" id="ulasan-notif"></div>
+          </form>
+          <div class="daftar-ulasan" id="daftar-ulasan"></div>
+        </div>
+      </section>
+
+      <div class="back-wrap">
+        <a href="../html/gunung.html" class="back">&larr; Kembali ke Daftar Gunung</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Gunung Indonesia &middot;
+        <a href="../html/maps.html">Peta Situs (Sitemap)</a>
+      </p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
